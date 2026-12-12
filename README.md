@@ -342,6 +342,8 @@ The `examples/` directory has ready-to-use HTML files showing how to embed Steps
 - **`embed-web-component.html`** — `<stepshots-demo>` web component
 - **`embed-iframe.html`** — Simple iframe embed
 
+When embedding a public demo, give the iframe a title that describes the demo. Open the published parent page in a clean profile or [a separate browser](https://cloudbrowser.tv/browser-in-browser) to confirm the visitor can see the first step and advance without your editor session. Check the embedded page as well as the standalone viewer link.
+
 ## Project Structure
 
 - **`crates/cli/`** — CLI binary (`stepshots-cli`)
